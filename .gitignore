@@ -1,0 +1,38 @@
+# Virtual Environments (ignores your my_env folder)
+my_env/
+venv/
+env/
+.venv/
+
+# Gradio temporary & flagged files (ignores .gradio/flagged/dataset1.csv)
+.gradio/
+flagged/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Local Hugging Face / PyTorch model caches & weights (if downloaded locally)
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+.cache/
+
+# Environment variables & API keys
+.env
+.env.*
+
+# IDE & Editor settings (VS Code, PyCharm)
+.vscode/
+.idea/
+
+# Windows & macOS system clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
